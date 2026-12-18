@@ -93,7 +93,7 @@ No configuration needed.
 
 ## Building
 
-Requirements: Visual Studio with the "Desktop development with C++" workload (MSVC v143 toolset + Windows SDK). The foobar2000 SDK (2026-10-01 release) is bundled under `sdk/` (redistributed under its own license, `sdk/sdk-license.txt`), so no separate download is needed.
+Requirements: Visual Studio with the "Desktop development with C++" workload (MSVC v143 toolset + Windows SDK). The foobar2000 SDK (2026-12-03 release) is bundled under `sdk/` (redistributed under its own license, `sdk/sdk-license.txt`), so no separate download is needed.
 
 In Visual Studio: open `foo_remote_art_fix.vcxproj`, pick `Release` and the target platform (`Win32` or `x64`), then Build. The DLL lands in `Win32\Release\` or `x64\Release\`.
 
@@ -203,7 +203,7 @@ SDK 提供了 `album_art_fallback` 入口：当封面管理器把所有来源（
 
 ## 构建
 
-需要：Visual Studio（安装时勾选“使用 C++ 的桌面开发”，含 MSVC v143 与 Windows SDK）。foobar2000 SDK（2026-10-01 版）已随仓库放在 `sdk\` 下（按自身许可分发，见 `sdk\sdk-license.txt`），无需单独下载。
+需要：Visual Studio（安装时勾选“使用 C++ 的桌面开发”，含 MSVC v143 与 Windows SDK）。foobar2000 SDK（2026-12-03 版）已随仓库放在 `sdk\` 下（按自身许可分发，见 `sdk\sdk-license.txt`），无需单独下载。
 
 在 Visual Studio 里：打开 `foo_remote_art_fix.vcxproj`，选择 `Release` 与目标平台（`Win32` 或 `x64`），然后“生成”。产物分别在 `Win32\Release\` 和 `x64\Release\`。
 
