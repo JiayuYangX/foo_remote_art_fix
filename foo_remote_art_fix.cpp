@@ -33,7 +33,7 @@
 
 DECLARE_COMPONENT_VERSION(
     "Remote Art Fix",
-    "1.1.1",
+    "1.1.2",
     "为依赖核心封面管线的主题/组件提取远程（WebDAV / HTTP(S)）曲目的内嵌封面。"
 );
 VALIDATE_COMPONENT_FILENAME("foo_remote_art_fix.dll");
